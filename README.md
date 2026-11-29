@@ -3,7 +3,7 @@
 <p align="center"><b>बोलिए और समाधान पाइए</b><br>
 Voice-first Assistant For Shops.</p>
 
-[▶ Watch the 3-minute demo](YOUR_YOUTUBE_LINK)
+[▶ Watch the 3-minute demo](https://youtu.be/wLAuLE6V5Zc?si=-q8rdkv9D63DvWII)
 
 ## Features
 - 🎙 Voice or typed commands in Hindi, English and Bangla
